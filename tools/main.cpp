@@ -66,7 +66,7 @@ int main (int argc, char** argv)
 		cout << "\t-o: output microsatellites file" << endl;
 		return 1;
 	}
-	while((opt = getopt(argc, argv,"m:r:l:L:i:o:")) != -1)
+	while((opt = getopt(argc, argv,"m:M:r:l:L:i:o:")) != -1)
 	{
 		switch(opt)
 		{
